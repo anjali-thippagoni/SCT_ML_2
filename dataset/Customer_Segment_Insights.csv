@@ -1,0 +1,6 @@
+cluster,age,annual_income,spending_score,customer_count,percentage,gender_female_pct,gender_male_pct,segment_profile,marketing_strategy
+0,42.71604938271605,55.2962962962963,49.51851851851852,81,40.5,59.25925925925925,40.74074074074074,"Average Income, Average Spending (Standard / Middle Class)","General newsletters, seasonal sales alerts, moderately priced bundles."
+1,32.69230769230769,86.53846153846153,82.12820512820512,39,19.5,53.84615384615385,46.15384615384615,"High Income, High Spending (Target / Elite)","Exclusive product launches, premium loyalty programs, direct VIP marketing."
+2,25.272727272727273,25.727272727272727,79.36363636363636,22,11.0,59.09090909090909,40.909090909090914,"Low Income, High Spending (Careless / Spendthrift)","Frequent alerts on discount deals, impulse-buy campaigns, flash sales."
+3,41.114285714285714,88.2,17.114285714285714,35,17.5,45.714285714285715,54.285714285714285,"High Income, Low Spending (Sensible / Careful)","Targeted promotions, value propositions, feedback surveys to understand low engagement."
+4,45.21739130434783,26.304347826086957,20.91304347826087,23,11.5,60.86956521739131,39.130434782608695,"Low Income, Low Spending (Conservative / Frugal)","Budget-friendly bundles, essential-goods discounts, basic loyalty rewards."
